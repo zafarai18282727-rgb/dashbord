@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Admin Portal",
+  "description": "A high-performance, role-based administration dashboard featuring AI-driven insights, full resource CRUD management, and secure authentication.",
+  "requestFramePermissions": []
+}
